@@ -55,6 +55,7 @@
   * 想看全程无字的爆笑默剧？👉 [Fab：小跃工厂](extras/fab-xiaoyue-factory/README.md)
   * 想看龙娘夹带私货设计新衣服？👉 [Mix：只是加了一点点我而已](extras/mix-a-little-bit-of-me/README.md#第1页)
   * 想看一块饼干如何引发长篇报告？👉 [Think：正在思考中……](extras/think-thinking-in-progress/README.md)
+  * 想看圣诞合唱团和自动化一起“同步”出什么？👉 [Sync：圣诞合唱派对](extras/sync-christmas-chorus/README.md)
 
 ---
 
@@ -85,6 +86,7 @@
 | **Fab** | **[小跃工厂](extras/fab-xiaoyue-factory/README.md)** | 全程无字爆笑漫画！小跃在包装流水线热心帮忙，竟把严苛的监工龙娘封箱发走！ | [📖 点击开始阅读](extras/fab-xiaoyue-factory/README.md) | 单页无字小品 | 2026-10-19 |
 | **Mix** | **[只是加了一点点我而已](extras/mix-a-little-bit-of-me/README.md)** | 给小跃设计全新战斗/日常服装，龙娘设计师借机疯狂夹带龙角龙尾私货…… | [📖 第1页](extras/mix-a-little-bit-of-me/README.md#第1页) · [第2页](extras/mix-a-little-bit-of-me/README.md#第2页) | 全2页独立番外 | 2026-10-20 |
 | **Think** | **[正在思考中……](extras/think-thinking-in-progress/README.md)** | 龙娘忙着评估饼干的风险，小跃已经吃完，还把最后一口递到了她嘴边。 | [📖 点击开始阅读](extras/think-thinking-in-progress/README.md) | 单页六格 · 未压缩原图 | 2026-10-28 |
+| **Sync** | **[圣诞合唱派对](extras/sync-christmas-chorus/README.md)** | 圣诞派对一路从噪声分组升级到自动化合唱，大家终于同步了……连喷嚏也一起。 | [📖 点击开始阅读](extras/sync-christmas-chorus/README.md) | 全8页独立番外 · 用户原图 | 2026-12-15 |
 
 ---
 
@@ -92,11 +94,11 @@
 
 ## 🔥 最新更新
 
-### 独立番外 Think：正在思考中……
+### 独立番外 Sync：圣诞合唱派对
 
-![番外Think：正在思考中……](extras/think-thinking-in-progress/Think.png)
+![番外Sync：圣诞合唱派对](extras/sync-christmas-chorus/Sync-p01.png)
 
-**[📖 阅读番外 Think](extras/think-thinking-in-progress/README.md)** · **[🔍 查看未压缩原图](extras/think-thinking-in-progress/Think.png)**
+**[📖 阅读番外 Sync](extras/sync-christmas-chorus/README.md)** · **[🔍 查看未压缩原图](extras/sync-christmas-chorus/Sync-p01.png)**
 
 正篇最新：[第04话：这家还得孵（上·中·下）](chapters/004-this-home-needs-hatching/README.md#上篇)。
 

@@ -9,7 +9,7 @@
 [![Quality](https://img.shields.io/badge/画质-原生超清%20%7C%20无损原图-orange.svg)](#-最佳阅读体验指引)
 [![Type](https://img.shields.io/badge/类型-全彩条漫%20%7C%20荒诞搞笑%20%7C%20现代日常-blue.svg)](#-故事简介)
 [![Chapters](https://img.shields.io/badge/正篇-连载至第04话-purple.svg)](series/xiaoyue-daily/README.md#正篇连载)
-[![Extras](https://img.shields.io/badge/独立番外-4篇已完结-pink.svg)](series/xiaoyue-daily/README.md#番外)
+[![Extras](https://img.shields.io/badge/独立番外-5篇已完结-pink.svg)](series/xiaoyue-daily/README.md#番外)
 
 **[🚀 立即开始阅读（第01话上篇）](series/xiaoyue-daily/chapters/001-this-egg-is-not-right/README.md#上篇)** · **[🔥 最新更新直达](#-最新更新)** · **[📖 正篇连载目录](#-正篇连载目录)** · **[🎉 独立番外目录](#-独立番外目录)** · **[🎭 登场角色](#-主要角色介绍)**
 
@@ -34,15 +34,15 @@
 
 ## 🔥 最新更新
 
-### 独立番外 Think：《正在思考中……》（单页六格）
+### 独立番外 Sync：《圣诞合唱派对》（八页）
 
-> 一块饼干让龙娘认真写起了报告，小跃倒是先把问题吃完了。
+> 圣诞派对从“稍微优化一下”开始，最后连合唱、喷嚏和音量都被同步了。
 
 <div align="center">
 
-![番外Think：正在思考中……](series/xiaoyue-daily/extras/think-thinking-in-progress/Think.png)
+![番外Sync：圣诞合唱派对](series/xiaoyue-daily/extras/sync-christmas-chorus/Sync-p01.png)
 
-**[📖 阅读番外 Think](series/xiaoyue-daily/extras/think-thinking-in-progress/README.md)** · **[🔍 查看未压缩原图](series/xiaoyue-daily/extras/think-thinking-in-progress/Think.png)**
+**[📖 阅读番外 Sync](series/xiaoyue-daily/extras/sync-christmas-chorus/README.md)** · **[🔍 查看未压缩原图](series/xiaoyue-daily/extras/sync-christmas-chorus/Sync-p01.png)**
 
 *正篇最新：[第04话：这家还得孵（上·中·下）](series/xiaoyue-daily/chapters/004-this-home-needs-hatching/README.md#上篇)*
 
@@ -84,6 +84,7 @@
 | **Fab** | **小跃工厂** | **全程无字幽默番外**！小跃包装流水线热心帮倒忙，竟然把严厉的龙娘监工一起打包送走？！ | [📖 点击阅读](series/xiaoyue-daily/extras/fab-xiaoyue-factory/README.md) | 单页无字小品 | 2026-10-19 |
 | **Mix** | **只是加了一点点我而已** | 为小跃量身定制全新服装，然而某位龙娘设计师却暗戳戳夹带私货塞满了龙翼与尾巴…… | [📖 第1页](series/xiaoyue-daily/extras/mix-a-little-bit-of-me/README.md#第1页) · [第2页](series/xiaoyue-daily/extras/mix-a-little-bit-of-me/README.md#第2页) | 全2页独立番外 | 2026-10-20 |
 | **Think** | **正在思考中……** | 一块饼干引发长篇风险评估，报告还没写完，小跃已经吃完并反向投喂…… | [📖 点击阅读](series/xiaoyue-daily/extras/think-thinking-in-progress/README.md) | 单页六格 | 2026-10-28 |
+| **Sync** | **圣诞合唱派对** | 圣诞派对越帮越热闹，自动化与统一音量终于让合唱团同步到了一起…… | [📖 点击阅读](series/xiaoyue-daily/extras/sync-christmas-chorus/README.md) | 全8页独立番外 · 用户原图 | 2026-12-15 |
 
 ---
 
@@ -120,7 +121,8 @@ XiaoYue-Comics/
 │           ├── tibo-real-origin/              # 番外 Tibo：真正的诞生原因
 │           ├── fab-xiaoyue-factory/           # 番外 Fab：小跃工厂（无字小品）
 │           ├── mix-a-little-bit-of-me/        # 番外 Mix：只是加了一点点我而已（双页）
-│           └── think-thinking-in-progress/   # 番外 Think：正在思考中……（六格）
+│           ├── think-thinking-in-progress/   # 番外 Think：正在思考中……（六格）
+│           └── sync-christmas-chorus/         # 番外 Sync：圣诞合唱派对（八页）
 │
 └── comics/                                    # 🔗 历史兼容目录（永久保留，保障既有外链与原图URL不失效）
     ├── README.md                              # 兼容层说明与新路径指引

@@ -11,7 +11,7 @@
 
 | 系列名称 | 题材与世界观 | 连载规模 | 开始阅读入口 | 最新更新动态 | 连载状态 |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **[小跃的奇妙日常](xiaoyue-daily/README.md)** | 现代魔法日常 · 荒诞搞笑 · 同居喜剧 | 4话正篇<br>4篇独立番外 | [🍳 从第01话开读](xiaoyue-daily/chapters/001-this-egg-is-not-right/README.md#上篇) | [番外 Think：正在思考中……](xiaoyue-daily/extras/think-thinking-in-progress/README.md) | 🟢 连载中 |
+| **[小跃的奇妙日常](xiaoyue-daily/README.md)** | 现代魔法日常 · 荒诞搞笑 · 同居喜剧 | 4话正篇<br>5篇独立番外 | [🍳 从第01话开读](xiaoyue-daily/chapters/001-this-egg-is-not-right/README.md#上篇) | [番外 Sync：圣诞合唱派对](xiaoyue-daily/extras/sync-christmas-chorus/README.md) | 🟢 连载中 |
 | **更多新系列** | *新平行宇宙筹划中* | — | 敬请期待 | 新系列立项筹划中 | ⏳ 企划中 |
 
 ---
@@ -31,6 +31,7 @@
     * [Fab：小跃工厂](xiaoyue-daily/extras/fab-xiaoyue-factory/README.md)（全程无字 · 流水线把监工打包送走）
     * [Mix：只是加了一点点我而已](xiaoyue-daily/extras/mix-a-little-bit-of-me/README.md#第1页)（双页小品 · GPT龙娘暗戳戳夹带私货）
     * [Think：正在思考中……](xiaoyue-daily/extras/think-thinking-in-progress/README.md)（六格喜剧 · 一块饼干与一份报告）
+    * [Sync：圣诞合唱派对](xiaoyue-daily/extras/sync-christmas-chorus/README.md)（八页喜剧 · 圣诞合唱与音量自动化）
 
 ---
 
